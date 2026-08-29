@@ -8,7 +8,7 @@
 
 ## 下載與執行
 
-1. 從 GitHub 的 **Releases** 下載 `SmoothMagnifier.exe`（推薦）。
+1. 從 GitHub 的 **Releases** 下載 `SmoothMagnifier.exe`。
 2. 直接雙擊 `SmoothMagnifier.exe` 開啟。
 
 這個發行版本已包含 .NET 執行環境，**不需要安裝 .NET、SDK 或其他套件**。
