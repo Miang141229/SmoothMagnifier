@@ -13,7 +13,6 @@
 
 這個發行版本已包含 .NET 執行環境，**不需要安裝 .NET、SDK 或其他套件**。
 
-若瀏覽器不允許下載 EXE，也可下載 `SmoothMagnifier-win-x64.zip`，解壓縮後再執行其中的 `SmoothMagnifier.exe`。
 
 若 Windows 顯示 SmartScreen 警告，請先確認檔案是從本專案的 GitHub Release 下載，再按「更多資訊」→「仍要執行」。
 
